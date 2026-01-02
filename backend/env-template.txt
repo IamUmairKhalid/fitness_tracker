@@ -1,0 +1,20 @@
+# Environment Configuration for Backend
+# Copy this file to .env and update the values
+
+# Database Configuration
+DB_HOST=localhost
+DB_PORT=5432
+DB_USERNAME=postgres
+DB_PASSWORD=arooba
+DB_NAME=fitness_tracker
+
+# Server Configuration
+PORT=3001
+
+# Instructions:
+# 1. Create a new file named .env in the backend folder
+# 2. Copy the contents above into the .env file
+# 3. Replace 'your_password_here' with your actual PostgreSQL password
+# 4. Save the file
+
+
